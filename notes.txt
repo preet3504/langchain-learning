@@ -1,0 +1,74 @@
+# Langchain importand component:
+1. Models
+2. Prompts
+3. Chains: 
+    - It's connect all LLMs, vector database, document-loaders together just like chain, it help to builds pipelines so all things chaines together
+4. Indexs: 
+    - It help you out with connection our application with external knowldege base just like (PDFs, database) .Import tools within this 
+    - Document loader: Load document
+    - Text Splitters: Split pdf into one by one formate
+    - Vector Store: Convert page data into embedding data and store into vector database
+    - Retriver
+5. Memory
+    - Types of Memory
+        1. Converstion buffer memory 
+        2. Converstion buffer window memory [send only last n number converstion into models]
+        3. Summarize based memory [Create a summary of converstion and use it]
+        4. Custome memory [Store specical information into memory]
+6. Agents:
+    - For building AI agents: That done work for us
+    - Features of AI agents
+        1. Reasoning capability
+        2. Tools
+
+
+# Langchain documetLoader:
+    - A documentLoader load data into the standard langchain document formate.
+    - A documentLoader is the component responsible for reading data from external sources and converting it into LangChain Document objects.
+
+    ## DoucmetLoaders:
+        1. textLoader
+        2. PyPdfLoader
+        3. WebBaseLoader
+        4. CSV Loader
+        5. Directory Loader
+      
+
+# Text Splitting
+    - Length base 
+    - Text structured
+    - Document structured
+    - Semantic Meaning base
+
+# Data embedding models
+    - A embedding models converts text, words, sentence, documents into a list of number called vectors.
+
+
+
+# Vector Store:
+    - A vector store is a lightweight tool/library used to store and search embeddings inside an application.
+        1. FAISS - Store into RAM memory
+        2. Chroma - Store into hard disk
+
+# Vector Database:
+    - A vector database is a full database system built for scalable, persistent, and production-grade vector search.
+        1. Pinecone
+        2. Qdrant
+        3. Weaviate
+
+
+# Indexing - From import data to spit them and do embedding and save into vector store all this process comes into indexing then
+            RAG (Retrieval Agumented Generation) comes into picture.
+
+
+# RAG (Retrieval Agumented Generation): Retrieve data + Generate answer
+    1. Retrieval :
+        - Retrieval is the process of finding the most relevant information from a knowledge (Vector Store) source before sending it to the LLM.
+
+    2. Agumented :
+        - This retrieved text (output) is added into the prompt.
+        - Inject retrieved data into prompt/context and send into the LLM
+    
+    3. Generation :
+        - Generation is the step where the LLM creates the final answer using the retrieved context.
+        - Generation is the process where the LLM produces the final answer using the retrieved and augmented context.
