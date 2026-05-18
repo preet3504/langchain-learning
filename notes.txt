@@ -61,9 +61,9 @@
             RAG (Retrieval Agumented Generation) comes into picture.
 
 
-# RAG (Retrieval Agumented Generation): Retrieve data + Generate answer
-    1. Retrieval :
-        - Retrieval is the process of finding the most relevant information from a knowledge (Vector Store) source before sending it to the LLM.
+# RAG (Retriever Agumented Generation): Retrieve data + Generate answer
+    1. Retriever :
+        - Retriever is the process of finding the most relevant information from a knowledge (Vector Store) source before sending it to the LLM.
 
     2. Agumented :
         - This retrieved text (output) is added into the prompt.
@@ -72,3 +72,11 @@
     3. Generation :
         - Generation is the step where the LLM creates the final answer using the retrieved context.
         - Generation is the process where the LLM produces the final answer using the retrieved and augmented context.
+
+
+# Retriever:
+    1. Wikipedia Retriever - Use Wikipedia API
+    2. VectorStore Retriever - Store locally and used it 
+    3. Maximal Marginal Relevance Retriever
+    4. Multi Query Retriever - Break single query into multiple sub-query and then retriev information for it
+    5. Contextual Compression Retriever - Improve retriever quality by compressing documents after retrieval based on user query
